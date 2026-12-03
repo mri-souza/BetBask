@@ -1,0 +1,2 @@
+1;Lakers;Los Angeles;0;2
+2;Bulls;Chicago;2;0
